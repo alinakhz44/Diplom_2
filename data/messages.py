@@ -1,0 +1,5 @@
+USER_EXISTS = "User already exists"
+REQUIRED_FIELDS = "Email, password and name are required fields"
+LOGIN_FAILED = "email or password are incorrect"
+UNAUTHORIZED = "You should be authorised"
+INGREDIENTS_REQUIRED = "Ingredient ids must be provided"
